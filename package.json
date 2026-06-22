@@ -1,0 +1,12 @@
+{
+  "name": "tesla-giveaway",
+  "version": "1.0.0",
+  "description": "Tesla Giveaway SPA with server backend",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "dependencies": {
+    "express": "^4.18.2"
+  }
+}
